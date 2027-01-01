@@ -1,6 +1,6 @@
 # 코드 너머에서 에이전트 성적표까지: 15권으로 이어 읽는 2026년 AI 전환
 
-> **초안 판본 (v1.1.0). 저자가 원고 전문을 검토하기 전에 공개한 판본입니다.** 내용은 바뀔 수 있습니다.
+> **초안 판본 (v1.1.1). 저자가 원고 전문을 검토하기 전에 공개한 판본입니다.** 내용은 바뀔 수 있습니다.
 
 2026년 한 해 동안 나온 15권을 쓰인 순서대로 이어 읽으며, 앞 책이 남긴 질문을 뒤 책이 어떻게 받았는지, 그 사이에 무엇이 바뀌었는지를 바뀐 순서 그대로 보여 준다.
 
@@ -9,7 +9,7 @@
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/beyond-code-to-scorecard](https://ksangki.github.io/beyond-code-to-scorecard/)
-- **EPUB**: [v1.1.0 다운로드](epub/코드-너머에서-에이전트-성적표까지-v1.1.0.epub)
+- **EPUB**: [v1.1.1 다운로드](epub/코드-너머에서-에이전트-성적표까지-v1.1.1.epub)
 - **책 소개**: [BOOK.md](BOOK.md)
 - **발표 자료**: [1시간 발표용 슬라이드 49장](https://ksangki.github.io/beyond-code-to-scorecard/presentation/) · 원천 [deck/slides.py](deck/slides.py)
 - **오프닝 영상**: [90초 모션그래픽](https://ksangki.github.io/beyond-code-to-scorecard/media/opening.mp4) · 웹 버전 첫 화면에도 실려 있다
@@ -79,6 +79,9 @@
 
 ## 책 정보
 
-- 저자: 김상기 ([ksangki.vercel.app](https://ksangki.vercel.app)) · 웹·EPUB v1.1.0 (2026-11-07, 초안 판본: 저자 전문 검토 전) · 한국어 · EPUB 3 (epubcheck 검증)
+- 저자: 김상기 ([ksangki.vercel.app](https://ksangki.vercel.app)) · 웹·EPUB v1.1.1 (2027-01-01, 초안 판본: 저자 전문 검토 전) · 한국어 · EPUB 3 (epubcheck 검증)
 - 라이선스: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
 - 제작: [book-writer 하네스](https://github.com/tobyilee/book-writer) v2.1.2
+
+
+v1.1.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-to-scorecard/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%97%90%EC%84%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%84%B1%EC%A0%81%ED%91%9C%EA%B9%8C%EC%A7%80-v1.1.1.epub)
