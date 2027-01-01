@@ -70,6 +70,8 @@
 
 ## 판 이력
 
+- v1.1.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-to-scorecard/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%97%90%EC%84%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%84%B1%EC%A0%81%ED%91%9C%EA%B9%8C%EC%A7%80-v1.1.1.epub)
+
 - **v1.1.0** (2026-11-07): 외부 편집 검토 반영(교정 6건, 문장 8곳, 「승인율」 통일), 삽화 4점 추가, 본문 그림 16점을 앞선 책들과 같은 방식으로 재작도, 부록 「자주 묻는 질문」 추가. 연말 공개 예정인 「들이는 사람들」을 권수에서 빼 「열다섯 권」으로 고치고 9장을 짧은 소개로 줄임. 웹판의 바깥 링크는 새 창으로 연다.
 - **v1.0.0** (2026-11-07): 초판. 저자 검토 전 초안 판본.
 
@@ -82,6 +84,3 @@
 - 저자: 김상기 ([ksangki.vercel.app](https://ksangki.vercel.app)) · 웹·EPUB v1.1.1 (2027-01-01, 초안 판본: 저자 전문 검토 전) · 한국어 · EPUB 3 (epubcheck 검증)
 - 라이선스: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
 - 제작: [book-writer 하네스](https://github.com/tobyilee/book-writer) v2.1.2
-
-
-v1.1.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-to-scorecard/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%97%90%EC%84%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%84%B1%EC%A0%81%ED%91%9C%EA%B9%8C%EC%A7%80-v1.1.1.epub)
